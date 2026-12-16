@@ -10,6 +10,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0258-add-digits](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0258-add-digits) |
 ## Recursion
 |  |
 | ------- |
@@ -50,4 +51,12 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0258-add-digits) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
