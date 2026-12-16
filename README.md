@@ -11,6 +11,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0258-add-digits](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0258-add-digits) |
+| [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
 ## Recursion
 |  |
 | ------- |
@@ -64,4 +65,24 @@
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
