@@ -31,6 +31,7 @@
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 ## Queue
 |  |
 | ------- |
@@ -59,4 +60,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0258-add-digits) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
