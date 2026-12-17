@@ -38,6 +38,7 @@
 | [0056-merge-intervals](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0239-sliding-window-maximum](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 ## Queue
 |  |
 | ------- |
@@ -95,6 +96,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+| [0414-third-maximum-number](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 ## Quicksort
 |  |
 | ------- |
