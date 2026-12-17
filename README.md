@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 ## Math
 |  |
@@ -66,6 +67,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0283-move-zeroes](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 ## Brainteaser
 |  |
