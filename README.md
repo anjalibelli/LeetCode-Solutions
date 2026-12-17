@@ -34,6 +34,7 @@
 ## Array
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 | [0239-sliding-window-maximum](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 ## Queue
@@ -89,4 +90,12 @@
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0292-nim-game) |
+## Sorting
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0056-merge-intervals) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/anjalibelli/LeetCode-Solutions/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
